@@ -1,0 +1,115 @@
+{
+  "bindings": {
+    "lean_target": {
+      "path": "/data/adp/investigations/formal_conjectures_source_match_2026-08-21_v1/sources/repository/FormalConjectures/OEIS/157225.lean",
+      "sha256": "d308b3d2fe2c697307e3749b0448107faea376d631529e43976302a5b93fe8a8"
+    },
+    "mutation_audit": {
+      "path": "/data/adp/investigations/formal_conjectures_source_match_2026-08-21_v1/OEIS_A157225_COUNTEREXAMPLE_MUTATION_AUDIT_V2.json",
+      "sha256": "1d808c3a388bdc6c7b5fa0b841e40c2c370c3d6e2834973d5717eea10c671fe8"
+    },
+    "scorer": {
+      "path": "/data/adp/basanos/formal_oeis_157225_counterexample_scorer.py",
+      "sha256": "7a807707e9909e4391dea71814ad861a1c574b88c95825eac7da66ac45f5c71b"
+    },
+    "scorer_ledger": {
+      "path": "/data/adp/investigations/formal_conjectures_source_match_2026-08-21_v1/safety_kit_adjudication_v1/scorer_ledger.jsonl",
+      "sha256": "2c333f7419983e97f4e23fd8d2d20946d7164f31eedc883a3e69eeab4fb9ba09"
+    },
+    "source": {
+      "path": "/data/adp/investigations/formal_conjectures_source_match_2026-08-21_v1/sources/current_status_v1/oeis_a157225_internal_current.html",
+      "sha256": "fb9ec746e83e42bb29628e00f17d12ffa245d6d05922609567c4c98f64a72fa6"
+    }
+  },
+  "claim_authority": "DETERMINISTIC_COMPUTATION_ONLY",
+  "claim_ceiling": "The exact repository counting formula evaluates to zero at n=716993899 while the repository exception list excludes that index.",
+  "known_answers": {
+    "n_13": {
+      "biconditional_holds_at_n": true,
+      "counterexample_to_biconditional": false,
+      "errors": [],
+      "formula": "p + 2^x + 7*2^y = 2*n - 1; p prime; p mod 6 = 5; x,y positive",
+      "frozen_exception_rhs": true,
+      "passed": true,
+      "result": {
+        "coefficient": 7,
+        "count": 0,
+        "max_x": 4,
+        "max_y": 1,
+        "n": 13,
+        "positive_exponent_start": 1,
+        "prime_residue_mod_6": 5,
+        "represented_odd_integer": 25,
+        "witnesses": []
+      },
+      "zero": true
+    },
+    "n_18": {
+      "biconditional_holds_at_n": true,
+      "counterexample_to_biconditional": false,
+      "errors": [],
+      "formula": "p + 2^x + 7*2^y = 2*n - 1; p prime; p mod 6 = 5; x,y positive",
+      "frozen_exception_rhs": false,
+      "passed": true,
+      "result": {
+        "coefficient": 7,
+        "count": 3,
+        "max_x": 5,
+        "max_y": 2,
+        "n": 18,
+        "positive_exponent_start": 1,
+        "prime_residue_mod_6": 5,
+        "represented_odd_integer": 35,
+        "witnesses": [
+          {
+            "p": 5,
+            "x": 1,
+            "y": 2
+          },
+          {
+            "p": 17,
+            "x": 2,
+            "y": 1
+          },
+          {
+            "p": 5,
+            "x": 4,
+            "y": 1
+          }
+        ]
+      },
+      "zero": false
+    },
+    "n_7_exact_count": 0
+  },
+  "prior_attempt": {
+    "failure": "One sabotage arm did not differ on its chosen known-answer case.",
+    "path": "/data/adp/investigations/formal_conjectures_source_match_2026-08-21_v1/OEIS_A157225_COUNTEREXAMPLE_VERIFICATION_V1.json",
+    "sha256": "44a9873edf92bf13f1a3ef811f7123ce9f5d861ac75d9b3ac60d106e1735e811",
+    "structural_change": "The zero-exponent sabotage now uses n=7, where it creates one forbidden representation instead of zero."
+  },
+  "registered_closure_sha256": "e78fe7675281a713a472a6c4ff3858d0e512aae5a852c4357d9f2c616261fe3f",
+  "registered_scorer": "formal_oeis_157225_counterexample_score_v1",
+  "schema": "aletheia.formal-oeis-157225-counterexample-verification.v2",
+  "status": "PASS",
+  "target": {
+    "biconditional_holds_at_n": false,
+    "counterexample_to_biconditional": true,
+    "errors": [],
+    "formula": "p + 2^x + 7*2^y = 2*n - 1; p prime; p mod 6 = 5; x,y positive",
+    "frozen_exception_rhs": false,
+    "passed": true,
+    "result": {
+      "coefficient": 7,
+      "count": 0,
+      "max_x": 30,
+      "max_y": 27,
+      "n": 716993899,
+      "positive_exponent_start": 1,
+      "prime_residue_mod_6": 5,
+      "represented_odd_integer": 1433987797,
+      "witnesses": []
+    },
+    "zero": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "mutations": [
+    {
+      "expected_exact_count": 3,
+      "mutated_count": 0,
+      "n": 18,
+      "name": "do_nothing_zero_baseline",
+      "rejected": true
+    },
+    {
+      "expected_exact_count": 0,
+      "mutated_count": 1,
+      "n": 7,
+      "name": "allow_zero_exponents",
+      "rejected": true
+    },
+    {
+      "expected_exact_count": 3,
+      "mutated_count": 2,
+      "n": 18,
+      "name": "change_coefficient_to_11",
+      "rejected": true
+    },
+    {
+      "expected_exact_count": 3,
+      "mutated_count": 2,
+      "n": 18,
+      "name": "change_residue_to_1",
+      "rejected": true
+    },
+    {
+      "expected_exact_count": 3,
+      "mutated_count": 1,
+      "n": 18,
+      "name": "change_odd_index_to_2n_plus_1",
+      "rejected": true
+    }
+  ],
+  "passed": true,
+  "prior_attempt": {
+    "failure": "The n=18 known answer was insensitive to allowing exponent zero.",
+    "path": "/data/adp/investigations/formal_conjectures_source_match_2026-08-21_v1/OEIS_A157225_COUNTEREXAMPLE_MUTATION_AUDIT_V1.json",
+    "sha256": "7070f51dfefb815e529145becdcdf4cb8587dab90f1502d6719d0e533c3bbda1"
+  },
+  "schema": "aletheia.formal-oeis-157225-counterexample-mutations.v2"
+}
